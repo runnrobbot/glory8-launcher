@@ -1,0 +1,10 @@
+node_modules/
+build/
+.env
+.env.local
+.DS_Store
+*.log
+
+src/lib/firebase.js
+
+package-lock.json
